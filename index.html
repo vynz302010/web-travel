@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelGo - Jelajahi Dunia</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>TravelGo</h2>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="#" class="active"><i class="icon">🏠</i> Beranda</a>
+                <a href="#"><i class="icon">✈️</i> Destinasi</a>
+                <a href="#"><i class="icon">ℹ️</i> Tentang Kami</a>
+                <a href="#"><i class="icon">📞</i> Kontak</a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="main-header">
+                <h1>Destinasi Populer</h1>
+                <button id="add-destination-btn" class="btn btn-primary">Tambah Destinasi</button>
+            </header>
+
+            <section id="destination-list" class="destination-grid">
+                </section>
+        </main>
+    </div>
+
+    <div id="form-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2 id="modal-title">Tambah Destinasi Baru</h2>
+            <form id="destination-form">
+                <input type="hidden" id="destination-id">
+                <div class="form-group">
+                    <label for="name">Nama Destinasi</label>
+                    <input type="text" id="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="location">Lokasi (e.g., Bali, Indonesia)</label>
+                    <input type="text" id="location" required>
+                </div>
+                <div class="form-group">
+                    <label for="image">URL Gambar</label>
+                    <input type="url" id="image" placeholder="https://contoh.com/gambar.jpg" required>
+                </div>
+                <div class="form-group">
+                    <label for="description">Deskripsi Singkat</label>
+                    <textarea id="description" rows="4" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Simpan</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
